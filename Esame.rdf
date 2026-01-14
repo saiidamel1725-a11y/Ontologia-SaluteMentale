@@ -1,0 +1,1424 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42/"
+     xml:base="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-42="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42">
+        <owl:versionIRI rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Propietà_delle_istanze_concrete -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Propietà_delle_istanze_concrete">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#IstanzeConcrete"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#IstanzeConcrete"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Proprietà_delle_entità_concettuali -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Proprietà_delle_entità_concettuali">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EntitàConcettuali"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EntitàConcettuali"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#can_coexist_with -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#can_coexist_with">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Proprietà_delle_entità_concettuali"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EmozioniCliniche"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EmozioniCliniche"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#has_symptom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#has_symptom">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Propietà_delle_istanze_concrete"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#IstanzeConcrete"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#is_associated_with_emotion -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#is_associated_with_emotion">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Proprietà_delle_entità_concettuali"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EmozioniCliniche"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#is_managed_by -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#is_managed_by">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Proprietà_delle_entità_concettuali"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#is_used_for_emotion -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#is_used_for_emotion">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Proprietà_delle_entità_concettuali"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EmozioniCliniche"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#is_variant_of_standard_technique -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#is_variant_of_standard_technique">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Proprietà_delle_entità_concettuali"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#is_variant_of_symptom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#is_variant_of_symptom">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Proprietà_delle_entità_concettuali"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#tends_to_co-occour_with -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#tends_to_co-occour_with">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Proprietà_delle_entità_concettuali"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Anamnesi_familiare_positiva_DisturbiMentali -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Anamnesi_familiare_positiva_DisturbiMentali">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#proprietà_delle_istanze_concrete"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Cause -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Cause">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Proprietà_delle_emozioni_cliniche"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Conseguenze -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Conseguenze">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Proprietà_delle_emozioni_cliniche"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Contesto_socio-economico-familiare -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Contesto_socio-economico-familiare">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#proprietà_delle_istanze_concrete"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Dati_medici_generali -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Dati_medici_generali">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#proprietà_delle_istanze_concrete"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Età -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Età">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#proprietà_delle_istanze_concrete"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Genere -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Genere">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#proprietà_delle_istanze_concrete"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Intervalli_temporali -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Intervalli_temporali">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Proprietà_delle_emozioni_cliniche"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Livello_di_istruzione -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Livello_di_istruzione">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#proprietà_delle_istanze_concrete"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Nome -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Nome">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#proprietà_delle_istanze_concrete"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Proprietà_delle_emozioni_cliniche -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Proprietà_delle_emozioni_cliniche"/>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Provenienza -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Provenienza">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#proprietà_delle_istanze_concrete"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Traumi -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Traumi">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#proprietà_delle_istanze_concrete"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#proprietà_delle_istanze_concrete -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#proprietà_delle_istanze_concrete"/>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Occupazione_lavorativa/Studio -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Occupazione_lavorativa/Studio">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#proprietà_delle_istanze_concrete"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EmozioniCliniche"/>
+        <rdfs:comment>L&apos;ansia è uno stato psicologico dell&apos;essere umano sperimentato in relazione a pericolo reale o potenziale, immediato o imminente. Si manifesta con sintomi fisici, psichici e con evitamento. In particolare, è considerata un meccanismo attraverso il quale gli individui si adattano a diverse condizioni ambientali (Gross, Hen 2005). L&apos;importanza funzionale dell&apos;a. presuppone l&apos;esistenza di un suo definito substrato neuroanatomico e neurofisiologico. L&apos;informazione sensoriale associata allo stimolo ansiogeno viene trasmessa dalle vie sensoriali esterne e viscerali al talamo per giungere alla porzione basolaterale dell&apos;amigdala attraverso due circuiti neuronali paralleli: una via rapida sottocorticale diretta proveniente dal talamo dorsale; una via lenta corticale che comprende la corteccia somatosensitiva primaria, l&apos;insula, il giro del cingolo anteriore/corteccia prefrontale (LeDoux 2000). I disturbi d&apos;ansia, di panico, fobici, ossessivi, postraumatici, classificati secondo il Diagnostic and statistical manual of mental disorders, sarebbero il risultato di uno squilibrio nel controllo del circuito corticale rispetto a quello sottocorticale.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EntitàConcettuali"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Depressione -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Depressione">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EmozioniCliniche"/>
+        <rdfs:comment>La dpressione è una condizione psicopatologica caratterizzata da sintomi psichici (tristezza marcata, anedonia, hopelessness, helplessness, sentimenti di colpa e autosvalutazione, disturbi della memoria e deterioramento cognitivo, idee suicidarie) e fisici (astenia, rallentamento o agitazione psicomotoria, disturbi del ritmo circadiano e del ciclo sonno-veglia, disturbi dell&apos;appetito e della sfera sessuale). Nel DSM-iv-TR (Diagnostic and Statistical Manual of mental disorders, Text Revision) e nell&apos;ICD-10 (International Classification of Diseases) la d. viene classificata tra i disturbi dell&apos;umore ed è suddivisa in d. unipolare (Disturbo depressivo maggiore, Disturbo distimico, Disturbo depressivo non altrimenti specificato) e bipolare (Bipolare i, Bipolare ii, Disturbo ciclotimico, Disturbo bipolare non altrimenti specificato).
+
+La prevalenza della depressione è alta in tutto il mondo, e la sua gravità può essere tale da produrre disabilità sociale e alti costi nell&apos;assistenza sanitaria. Infatti, secondo alcune stime dell&apos;Organizzazione mondiale della sanità essa può essere considerata la seconda causa di invalidità tra le malattie croniche (WHO 2003).</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EmozioniCliniche -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EmozioniCliniche">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EntitàConcettuali"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EntitàConcettuali -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EntitàConcettuali"/>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#IstanzeConcrete -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#IstanzeConcrete"/>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Persone_ConDifficoltàCognitive -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Persone_ConDifficoltàCognitive">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#IstanzeConcrete"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Persone_SenzaDifficoltàCognitive -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Persone_SenzaDifficoltàCognitive">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#IstanzeConcrete"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EntitàConcettuali"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Cognitivi -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Cognitivi">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Comportamentali -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Comportamentali">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Psicoemotivi -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Psicoemotivi">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#A -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#A">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#IstanzeConcrete"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Persone_SenzaDifficoltàCognitive"/>
+        <untitled-ontology-42:has_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Battito_cardiaco_accelerato"/>
+        <untitled-ontology-42:has_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Difficoltà_di_concentrazione"/>
+        <untitled-ontology-42:has_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbi_del_sonno"/>
+        <untitled-ontology-42:has_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Eccessiva_preoccupazione"/>
+        <untitled-ontology-42:has_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Irrequietezza"/>
+        <untitled-ontology-42:has_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Tremori"/>
+        <untitled-ontology-42:Età rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">17</untitled-ontology-42:Età>
+        <untitled-ontology-42:Genere>M</untitled-ontology-42:Genere>
+        <untitled-ontology-42:Nome>Alessio</untitled-ontology-42:Nome>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Alimentazione_equilibrata -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Alimentazione_equilibrata">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <rdfs:comment>Strategia volta a fornire al corpo e alla mente i nutrienti necessari per mantenere energia stabile, benessere psicologico e funzionalità cognitiva ottimale. Suggerisce pasti regolari, ricchi di frutta, verdura, cereali integrali, proteine magre e grassi sani, evitando eccessi di zuccheri, grassi saturi e alimenti ultra-processati. Ad esempio, si può adottare una dieta mediterranea, caratterizzata da frutta, verdura, legumi, pesce e olio d’oliva, o una dieta DASH, che favorisce il controllo del peso e il benessere cardiovascolare: entrambe sono utili per sostenere anche la salute mentale. Integrare questa strategia con una corretta idratazione e moderazione del consumo di caffeina e alcol contribuisce a migliorare l’umore e la gestione dei sintomi depressivi.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Alterazione_appetito -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Alterazione_appetito">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Alimentazione_equilibrata"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attività_fisica_regolare"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Guided_self_strutturato"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Psicoeducazione"/>
+        <rdfs:comment>Modificazioni significative dell’appetito che possono portare a mangiare molto meno o molto più del solito, con conseguenti variazioni di peso. L’utente può riferire perdita di interesse per il cibo o, al contrario, uso del cibo come forma di conforto emotivo.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Anedonia -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Anedonia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Psicoemotivi"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attività_fisica_regolare"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Behavior_Activation"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Guided_self_strutturato"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Journaling_positivo"/>
+        <untitled-ontology-42:tends_to_co-occour_with rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Diminuzione_o_attivazione_psicomotoria"/>
+        <untitled-ontology-42:tends_to_co-occour_with rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Isolamento_sociale"/>
+        <untitled-ontology-42:tends_to_co-occour_with rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Suicidio"/>
+        <rdfs:comment>Riduzione marcata della capacità di provare piacere o interesse per attività che in passato erano significative. L’utente può dire che “nulla gli fa più effetto” o che anche le cose positive “non arrivano più”.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EmozioniCliniche"/>
+        <untitled-ontology-42:can_coexist_with rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <rdfs:comment>l disturbo d’ansia generalizzata può essere descritto come una condizione in cui è presente la “coesistenza di tutti o quasi tutti i bias” cognitivi associati all’ansia di tratto. Tali bias riguardano l’ambiente esterno, la propria attività fisiologica, il proprio comportamento e le rappresentazioni dei possibili eventi futuri negativi, configurandosi quale una forma pervasiva e non circoscritta di ansia. Questa condizione si inserisce nel quadro dei disturbi d’ansia classificati secondo il Diagnostic and Statistical Manual of Mental Disorders, che “sarebbero il risultato di uno squilibrio nel controllo del circuito corticale rispetto a quello sottocorticale”, con un’insufficiente regolazione delle risposte emotive automatiche.
+
+Sul piano cognitivo, l’ansia di tratto — strettamente connessa al disturbo — è associata a fattori attentivi caratterizzati da “attenzione preferenziale verso stimoli minacciosi”, a fattori interpretativi che portano a interpretare in modo minaccioso situazioni e stimoli ambigui”, e a una tendenza a ricordare &quot;preferenzialmente&quot; informazioni allarmanti, soprattutto a livello di memoria implicita (Williams et al. 1988).
+
+Nel disturbo d’ansia generalizzata, tali bias non sono selettivi ma simultanei, determinando uno stato persistente di ansia che non è legato a uno stimolo specifico, bensì a una valutazione generalizzata di pericolo, in cui i bias interpretativi sembrano svolgere un ruolo causale primario rispetto a quelli attentivi (Wilson, MacLeod 2003).</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Aspettativa_ansiosa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Aspettativa_ansiosa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Psicoemotivi"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Circolazione_del_rimuginio"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Costruzione_worry_tree"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Esosizione_graduale_alle_situazioni_temute"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Pausa_dalle_preoccupazioni"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <rdfs:comment>Stato emotivo caratterizzato dalla sensazione costante che qualcosa di negativo stia per accadere. L’utente può descrivere questo sintomo come “vivere sempre in attesa del peggio”, “non riuscire mai a rilassarsi” o sentirsi continuamente in allerta, anche in assenza di pericoli concreti.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attivazione_Fisiologica -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attivazione_Fisiologica">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Mindfulness_based_cognitive_therapy"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Respirazione_diaframmatica"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Rilassamento_muscolare_progressivo"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <untitled-ontology-42:tends_to_co-occour_with rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbi_del_sonno"/>
+        <untitled-ontology-42:tends_to_co-occour_with rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Facile_affaticabilità"/>
+        <untitled-ontology-42:tends_to_co-occour_with rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Tensione_muscolare"/>
+        <rdfs:comment>L’attivazione fisiologica è una reazione automatica dell’organismo che si verifica quando una persona percepisce una situazione come minacciosa o stressante. Nell’ansia rappresenta uno dei sintomi principali ed è legata all’attivazione del sistema nervoso autonomo, che prepara il corpo a reagire. Questa risposta si traduce in un aumento del battito cardiaco, in un respiro più rapido e affannoso, oltre che in tremori, spasmi muscolari e sudorazione. Tali manifestazioni riflettono uno stato di allerta generale dell’organismo che, nei disturbi d’ansia, tende a essere eccessivo o prolungato anche in assenza di un reale pericolo. In particolare: 
+
+(1) Accelerazione del battito cardiaco (tachicardia), dovuta all’aumento dell’attività adrenergica, che incrementa la portata cardiaca;
+(2) Respiro affannoso o iperventilazione, conseguente all’aumentata richiesta di ossigeno e alla tensione muscolare toracica;
+(3) Spasmi muscolari e tremori, espressione dell’eccessiva attivazione neuromuscolare;
+(4) Sudorazione, causata dalla stimolazione delle ghiandole sudoripare, finalizzata alla regolazione termica in condizioni di stress.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attività_fisica_regolare -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attività_fisica_regolare">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <rdfs:comment>Approccio consistente nello svolgimento di esercizi corporei in modo costante e pianificato, con graduale aumento dell’intensità dell’allenamento sulla base delle capacità e condizioni fisiche del soggetto in questione. Esempi di attività sono: camminate, corsa, nuoto allenamento leggero, attività di movimento dolce. In particolare, la pratica regolare. La pratica regolare favorisce la regolazione dell’umore, riduce la tensione fisica e mentale e migliora il livello di energia generale. Non è orientata alla performance, ma alla continuità: anche brevi sessioni contribuiscono a creare una routine stabile che sostiene il benessere psicologico e aiuta a contrastare l’isolamento, l’apatia e l’attivazione ansiosa.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#B -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#B">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#IstanzeConcrete"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Persone_SenzaDifficoltàCognitive"/>
+        <untitled-ontology-42:has_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Anedonia"/>
+        <untitled-ontology-42:has_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Difficoltà_di_pensiero"/>
+        <untitled-ontology-42:has_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Isolamento_sociale"/>
+        <untitled-ontology-42:has_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sensi_di_colpa"/>
+        <untitled-ontology-42:Età rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32</untitled-ontology-42:Età>
+        <untitled-ontology-42:Genere>F</untitled-ontology-42:Genere>
+        <untitled-ontology-42:Nome>Giovanna</untitled-ontology-42:Nome>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Battito_cardiaco_accelerato -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Battito_cardiaco_accelerato">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_variant_of_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attivazione_Fisiologica"/>
+        <rdfs:comment>Percezione intensa e consapevole del battito cardiaco, che appare rapido, irregolare o “forte”. L’utente può temere che si tratti di un problema fisico grave, descrivendo sensazioni come “cuore che scappa”, “palpitazioni” o “colpo al petto”.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Behavior_Activation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Behavior_Activation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <rdfs:comment>Approccio volto a contrastare la depressione aiutando la persona a riprendere gradualmente attività piacevoli o significative che erano state abbandonate a causa del malessere emotivo. L’obiettivo è rompere il circolo vizioso dell’evitamento e dell’apatia, promuovendo esperienze positive che migliorano l’umore. Ad esempio, si può iniziare programmando piccole attività quotidiane come fare una passeggiata di 10 minuti, telefonare a un amico o dedicarsi a un hobby creativo, aumentando progressivamente la complessità e la frequenza delle attività. Monitorare le sensazioni prima e dopo ciascuna attività permette di riconoscere il legame tra comportamento e umore, favorendo una maggiore motivazione e autonomia nella gestione della propria vita.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#C -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#C">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#IstanzeConcrete"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Persone_ConDifficoltàCognitive"/>
+        <untitled-ontology-42:has_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Aspettativa_ansiosa"/>
+        <untitled-ontology-42:has_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Facile_affaticabilità"/>
+        <untitled-ontology-42:has_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Isolamento_sociale"/>
+        <untitled-ontology-42:Età rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">24</untitled-ontology-42:Età>
+        <untitled-ontology-42:Genere>M</untitled-ontology-42:Genere>
+        <untitled-ontology-42:Nome>Giacomo</untitled-ontology-42:Nome>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Circolazione_del_rimuginio -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Circolazione_del_rimuginio">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <rdfs:comment>Approccio che prevede interventi cognitivi progettati per ridurre la tendenza a pensieri ripetitivi, intrusivi e orientati a scenari negativi futuri. L’obiettivo non è eliminare i pensieri, ma limitarne l’impatto e la pervasività, aiutando la persona a distinguere tra preoccupazioni utili e non utili. Queste tecniche prevedono, ad esempio, il rinvio intenzionale delle preoccupazioni a momenti specifici della giornata, la loro esternalizzazione tramite annotazione scritta e il ritorno deliberato al compito presente. In questo modo si interrompe il ciclo di rimuginio continuo, favorendo un maggiore senso di controllo cognitivo ed emotivo. In un contesto concreto si potrebbero seguire favorire i seguenti passaggi: 
+
+(1) Riconoscimento del rimuginio; 
+(2) Sospensione intenzionale del pensiero oggetto del rimuginio; 
+(3) Annotazione rapida (questo passaggio riduce l’urgenza mentale di doverci pensare subito);
+(4) Programmazione del tempo di preoccupazione in cui lavorare in modo strutturato sul rimuginio(es. dalle 18:30 alle 18:50: fuori da questo arco temporale non penso agli elementi di preoccupazione); 
+(5) Ritorno al presente (focalizzare l’attenzione sull’attività in corso); 
+(6) Chiusura intenzionale (dopo il lavoro strutturato il pensiero rimuginato viene consapevolmente chiuso).</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Costruzione_worry_tree -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Costruzione_worry_tree">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <rdfs:comment>Approccio cognitivo-comportamentale per la gestione delle preoccupazioni strutturando e distinguendo i pensieri ansiosi in modo chiaro. Consiste nel classificare ogni preoccupazione come risolvibile o non risolvibile. Per le preoccupazioni risolvibili, si pianificano azioni concrete per affrontarle, mentre per quelle non risolvibili, si imparano strategie per accettarle senza lasciarsi travolgere. Questo processo trasforma un flusso disorganizzato di pensieri in un albero decisionale chiaro, fornendo un metodo pratico per affrontare le preoccupazioni quotidiane.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Diarrea -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Diarrea">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_variant_of_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Problemi_gastrointestinali"/>
+        <rdfs:comment>Condizione caratterizzata da evacuazioni intestinali frequenti e/o feci liquide o semiliquide, spesso associate a un aumento della motilità intestinale. Può essere accompagnata da urgenza evacuativa, crampi addominali e sensazione di incompleto controllo intestinale, e può manifestarsi in risposta a infezioni, alterazioni alimentari, farmaci o stati di stress e attivazione emotiva.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Difficoltà_di_concentrazione -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Difficoltà_di_concentrazione">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Cognitivi"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Mindfulness_based_cognitive_therapy"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Problem_solving"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Regolazione_ritmi_sonno_veglia"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <rdfs:comment>Ridotta capacità di mantenere l’attenzione su compiti, conversazioni o letture. L’utente può riferire di “perdere il filo”, “non riuscire a seguire” o dover rileggere più volte le stesse informazioni.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Difficoltà_di_decisione -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Difficoltà_di_decisione">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Cognitivi"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Guided_self_strutturato"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Pacing"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Problem_solving"/>
+        <rdfs:comment>Incapacità o forte esitazione nel prendere decisioni, anche semplici. L’utente può sentirsi bloccato, temere di sbagliare o percepire ogni scelta come eccessivamente gravosa.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Difficoltà_di_pensiero -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Difficoltà_di_pensiero">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Cognitivi"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Guided_self_strutturato"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Pacing"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Psicoeducazione"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <rdfs:comment>Rallentamento generale dei processi cognitivi, con sensazione di mente vuota, confusa o poco reattiva. L’utente può parlare di “nebbia mentale” o difficoltà a formulare pensieri chiari.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Diminuzione_o_attivazione_psicomotoria -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Diminuzione_o_attivazione_psicomotoria">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Comportamentali"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Behavior_Activation"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Guided_self_strutturato"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Pacing"/>
+        <rdfs:comment>Rallentamento marcato dei movimenti, del linguaggio e delle iniziative oppure, in alcuni casi, agitazione motoria. L’utente può apparire molto lento o, al contrario, agitato senza uno scopo chiaro.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbi_del_sonno -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbi_del_sonno">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Mindfulness_based_cognitive_therapy"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Regolazione_ritmi_sonno_veglia"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <rdfs:comment>Alterazioni persistenti del ritmo o della qualità del sonno che possono includere difficoltà ad addormentarsi, risvegli frequenti, risveglio precoce o sonno percepito come non ristoratore. L’utente può descrivere questo sintomo parlando di “mente che non si spegne”, “notte passata a rigirarsi”, “sonno leggero”, oppure di sentirsi stanco anche dopo molte ore a letto. Questo sintomo spesso interagisce con altri aspetti emotivi e cognitivi, amplificando stanchezza, irritabilità e difficoltà di concentrazione.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Depressione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#EmozioniCliniche"/>
+        <rdfs:comment>Il disturbo depressivo maggiore, detto anche depressione endogena o depressione unipolare, è un disturbo dell’umore caratterizzato da profonda tristezza, calo della spinta vitale, perdita di interesse verso le normali attività, pensieri negativi e pessimistici, disturbi nelle funzioni cognitive e sintomi vegetativi come alterazione del sonno e dell’appetito.
+(Otte et al., 2016)
+
+Dal punto di vista diagnostico, la depressione maggiore è un disturbo psichiatrico debilitante caratterizzato dalla presenza di almeno un episodio depressivo della durata minima di due settimane, ed è stato formalmente inserito nel DSM-III nel 1980, rimanendo classificato anche nell’attuale DSM-5.
+
+Secondo l’Organizzazione Mondiale della Sanità, la depressione maggiore è uno dei disturbi più invalidanti al mondo, con un costo sociale elevatissimo, e spesso associato ad altre problematiche cliniche. A sostegno di tali informazioni, diverse statistiche sostengono che una perosna su sei sviluppa almeno un episodio depressivo maggiore nel corso della propria vita, con un&apos;incidenza maggiore nelle donne. 
+
+Inoltre, in generale l&apos;andamento del disturbo è variabile: in alcuni casi si osserva una remissione completa, in altri una cronicizzazione. Una maggiore severità dei sintomi, la presenza di comorbidità psichiatriche e di traumi infantili rendono più complesso il percorso di guarigione. Inoltre, dopo la remissione, possono persistere sintomi residuali che riducono la qualità di vita e la probabilità di ricaduta è elevata, con fino all’80% dei pazienti che sviluppa almeno un secondo episodio depressivo nel corso della vita.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Dolore_addominale -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Dolore_addominale">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_variant_of_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Problemi_gastrointestinali"/>
+        <rdfs:comment>Sensazione di fastidio, crampo, pressione o dolore localizzata nella regione dell’addome, che può variare per intensità, durata e qualità. Può manifestarsi come dolore continuo o intermittente. In ambito ansioso-depressivo è spesso legato a processi di somatizzazione e a un’aumentata sensibilità intestinale, ed è comunemente influenzato da stress emotivo.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Eccessiva_preoccupazione -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Eccessiva_preoccupazione">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Psicoemotivi"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Circolazione_del_rimuginio"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Costruzione_worry_tree"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Mindfulness_based_cognitive_therapy"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Pausa_dalle_preoccupazioni"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Problem_solving"/>
+        <untitled-ontology-42:tends_to_co-occour_with rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Difficoltà_di_concentrazione"/>
+        <untitled-ontology-42:tends_to_co-occour_with rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbi_del_sonno"/>
+        <untitled-ontology-42:tends_to_co-occour_with rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Irritabilità"/>
+        <untitled-ontology-42:tends_to_co-occour_with rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Rimuginio"/>
+        <rdfs:comment>Tendenza persistente a preoccuparsi per numerosi aspetti della vita quotidiana, spesso in modo sproporzionato. I pensieri sono difficili da interrompere e l’utente può descriverli come una “giostra mentale” o un “loop” di scenari negativi.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Emicrania -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Emicrania">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Mindfulness_based_cognitive_therapy"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <rdfs:comment>Mal di testa ricorrente che può variare da lieve a intenso, talvolta pulsante, spesso associato a sensibilità a luce, rumori o stress. L’utente può parlare di “testa che scoppia”, “pressione alla testa” o “dolore che arriva quando sono teso o giù di morale”. È frequentemente collegata a tensione muscolare e affaticamento mentale.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Esosizione_graduale_alle_situazioni_temute -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Esosizione_graduale_alle_situazioni_temute">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <rdfs:comment>Approccio consistente nell’affrontare progressivamente le situazioni, oggetti o pensieri che generano ansia, iniziando dai contesti meno stressanti e avanzando gradualmente verso quelli più difficili. L’obiettivo è ridurre la paura attraverso l’esperienza diretta, dimostrando al cervello che le situazioni temute non causano danni reali. In pratica, la persona crea una lista di stimoli ansiogeni ordinati dal meno al più spaventoso, li affronta in modo controllato e ripetuto, osservando come l’ansia diminuisce naturalmente nel tempo. Ad esempio, se si ha paura di parlare in pubblico, si può iniziare leggendo un breve testo davanti a uno specchio, poi a un familiare, poi a un piccolo gruppo di amici, e infine in un contesto più ampio come una riunione o una presentazione. L’esposizione graduale permette di sviluppare sicurezza e promuove una gestione consapevole della propria ansia.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Facile_affaticabilità -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Facile_affaticabilità">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attività_fisica_regolare"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Regolazione_ritmi_sonno_veglia"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Supporto_sociorelazionale"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <rdfs:comment>Sensazione costante di stanchezza fisica o mentale che emerge anche in assenza di sforzi significativi. La persona può riferire di sentirsi “scarica”, “senza energie”, “come se tutto richiedesse uno sforzo enorme”. L’affaticamento può manifestarsi sia come esaurimento corporeo sia come difficoltà a sostenere attività cognitive prolungate, ed è spesso percepito come frustrante o incomprensibile dall’utente stesso.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Guided_self_strutturato -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Guided_self_strutturato">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <rdfs:comment>Approccio di supporto psicologico in cui l’individuo segue un percorso guidato, basato su principi terapeutici come la CBT o la Behavior Activation, con materiali strutturati (esercizi, schede di auto-riflessione, strategie pratiche) pensati per affrontare specifici sintomi emotivi o comportamentali. L’obiettivo è rendere l’utente autonomo nel riconoscere schemi disfunzionali e mettere in pratica tecniche adattive, con un supporto minimo da parte di un professionista. Ad esempio, il percorso può prevedere che la persona identifichi un pensiero negativo ricorrente, lo annoti su un diario guidato, analizzi le evidenze a favore e contro, e poi applichi un esercizio pratico di ristrutturazione cognitiva o di pianificazione comportamentale per modificarlo.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Impulsività -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Impulsività">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Comportamentali"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Guided_self_strutturato"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Psicoeducazione"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <rdfs:comment>Comportamenti improvvisi e poco ponderati, spesso come tentativo di alleviare un disagio emotivo intenso. L’utente può riferire azioni fatte “senza pensarci” e poi rimpianti.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Irrequietezza -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Irrequietezza">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Comportamentali"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attività_fisica_regolare"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Rilassamento_muscolare_progressivo"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Yoga"/>
+        <rdfs:comment>Incapacità di stare fermi o rilassarsi, con bisogno costante di muoversi o cambiare posizione. L’utente può descrivere una sensazione interna di agitazione o tensione che “non trova sfogo”</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Irritabilità -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Irritabilità">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Psicoemotivi"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attività_fisica_regolare"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Mindfulness_based_cognitive_therapy"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Yoga"/>
+        <rdfs:comment>Facile attivazione di reazioni di fastidio, rabbia o impazienza. L’utente può riconoscere di “scattare per nulla” o di sentirsi costantemente nervoso, spesso provando senso di colpa per le proprie reazioni.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Isolamento_sociale -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Isolamento_sociale">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Comportamentali"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Supporto_sociorelazionale"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_interpersonale"/>
+        <rdfs:comment>Tendenza a ridurre o evitare i contatti sociali, spesso per mancanza di energia, interesse o timore di non essere compresi. L’utente può riferire di “chiudersi in casa” o di evitare risposte e incontri.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Journaling_positivo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Journaling_positivo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <rdfs:comment>Approccio che aiuta a migliorare l’umore e la consapevolezza emotiva attraverso la scrittura di pensieri, esperienze e progressi positivi. L’obiettivo è spostare l’attenzione dagli schemi mentali negativi a quelli costruttivi, rinforzando il senso di gratitudine e realizzazione personale. Ad esempio, ogni giorno si può dedicare qualche minuto a scrivere tre cose che sono andate bene, riflettere su un successo personale o annotare gesti gentili ricevuti o compiuti. Questa pratica regolare aiuta il modello cognitivo dell’individuo a consolidare associazioni positive e a identificare strategie efficaci per affrontare le difficoltà emotive.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Mindfulness_based_cognitive_therapy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Mindfulness_based_cognitive_therapy">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <rdfs:comment>Nota anche più seplicemente com MBCT, si tratta di un approccio che, integrando pratiche di mindfulness con principi della terapia cognitiva, si focalizza sullo sviluppo di un senso di consapevolezza del momento presente sempre maggiore e sull’osservazione dei pensieri, emozioni e sensazioni corporee così come emergono, senza l’obbiettivo di giudicarli o modificarli direttamente. Il fine pratico consiste nell’aiutare il “paziente” a riconoscere i propri schemi mentali abituali, con particolare focus su quelli ripetitivi e automatici, cosicché egli possa sviluppare rispetto a quest’ultimi un rapporto più distaccato e flessibile. Attraverso l’allenamento dell’attenzione e dell’accettazione, la MBCT favorisce una riduzione della rimuginazione e della ruminazione, migliorando la capacità di rispondere in modo più adattivo alle difficoltà emotive.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Nausea -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Nausea">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_variant_of_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Problemi_gastrointestinali"/>
+        <rdfs:comment>Sensazione soggettiva di malessere localizzata prevalentemente a livello dello stomaco e della gola, spesso descritta come bisogno imminente di vomitare, anche in assenza di vomito effettivo.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Pacing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Pacing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <rdfs:comment>Approccio consistente nel pianificare e modulare le attività quotidiane in modo da bilanciare periodi di impegno e di riposo, evitando sia il sovraccarico che l’inattività prolungata. L’obiettivo è migliorare la gestione dell’energia e ridurre il rischio di peggioramento dei sintomi, come affaticamento, stress o umore depresso. Ad esempio, una persona può suddividere un compito lungo in blocchi di 30 minuti intervallati da pause di 5-10 minuti, alternando attività fisiche leggere a momenti di relax o esercizi di respirazione, monitorando costantemente il proprio livello di energia e adattando il ritmo in base alle sensazioni corporee e all’umore.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Pausa_dalle_preoccupazioni -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Pausa_dalle_preoccupazioni">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <rdfs:comment>Approccio consiste nel dedicare momenti specifici della giornata per affrontare i pensieri ansiosi, invece di lasciarli invadere continuamente la mente. L’idea è di assegnare un “tempo della preoccupazione” durante il quale si annotano o si riflettono sui pensieri intrusivi, valutandoli e cercando soluzioni concrete, e poi sospendere ulteriori rimuginazioni per il resto della giornata. Ad esempio, una persona può decidere di dedicare 15 minuti ogni pomeriggio per scrivere le proprie preoccupazioni su un foglio e pianificare eventuali azioni, mentre durante il resto della giornata rimanda intenzionalmente questi pensieri. Questa pratica aiuta a ridurre il circolo vizioso del rimuginio costante. Si tratta di un approccio in parte sovrapponibile con le tecniche di circolazione del rimuginio, ma mentre quest’ultime pongono l’accento su un’azione immediata da compiere ogni volta nel momento in cui presenta un determinato pensiero intrusivo, la prima si basa sua una gestione generale del tempo e del flusso dei pensieri, al di là della sua manifestazione o meno in un determinato momento.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Problem_solving -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Problem_solving">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <rdfs:comment>Approccio strutturato che aiuta la persona ad affrontare difficoltà concrete in modo sistematico e razionale. Consiste nell’identificare chiaramente il problema, generare possibili soluzioni alternative, valutarne vantaggi e svantaggi di ciascuna soluzione individuata, scegliere l’opzione più funzionale e metterla in atto monitorandone gli effetti. L’obiettivo non è eliminare le emozioni negative, ma ridurre il senso di impotenza e sopraffazione a cui esse danno luogo, aumentando conseguentemente la percezione di controllo nelle proprie azioni quotidiane. Si tratta di un approccio che permette lo sviluppo di una maggiore consapevolezza nelle operazioni decisionali.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Problemi_gastrointestinali -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Problemi_gastrointestinali">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attività_fisica_regolare"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <rdfs:comment>Disturbi dell’apparato digerente che includono nausea, dolore addominale, diarrea, o sensazione di “nodo allo stomaco”. L’utente può riferire che lo stomaco “reagisce” allo stress o alle emozioni, oppure che determinati stati emotivi si manifestano immediatamente a livello viscerale. Questi sintomi sono spesso descritti come imprevedibili e difficili da controllare.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Psicoeducazione -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Psicoeducazione">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <rdfs:comment>Apporccio che mira a fornire alle persone informazioni chiare e pratiche sui propri sintomi, sui fattori che li influenzano e sulle strategie di gestione efficaci. L’obiettivo è aumentare la consapevolezza e la capacità di affrontare la condizione in modo autonomo e informato. Ad esempio, una persona con depressione potrebbe imparare a riconoscere i segnali precoci di abbassamento dell’umore, comprendere l’importanza di mantenere routine regolari di sonno e attività fisica, e applicare tecniche di problem solving quotidiano per gestire piccoli ostacoli prima che diventino fonte di stress maggiore.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Regolazione_ritmi_sonno_veglia -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Regolazione_ritmi_sonno_veglia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <rdfs:comment>Approccio che mira a ristabilire un ciclo regolare di sonno e attività durante la giornata, in modo da sostenere il funzionamento dell’orologio biologico e migliorare la qualità del riposo. Consiste nel mantenere orari stabili per andare a dormire e per svegliarsi, ridurre comportamenti che interferiscono con il sonno (es. uso di dispositivi elettronici la sera, sonnellini prolungati diurni) e associare il letto principalmente al dormire. Esempio pratico: una persona stabilisce di andare a letto ogni sera alle 23:30 e di svegliarsi alle 7:00, anche nei fine settimana, in particolare, un’ora prima di dormire spegne schermi e luci intense, svolge un’attività rilassante (es. leggere o fare respirazione lenta) e, se durante il giorno si sente stanca, evita di dormire più di 20 minuti nel primo pomeriggio. In questo modo il corpo impara progressivamente a riconoscere</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Respirazione_diaframmatica -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Respirazione_diaframmatica">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <rdfs:comment>Tecnica di regolazione fisiologica che promuove un respiro lento e profondo per ridurre l’attivazione del sistema nervoso e favorire uno stato di calma. In particolare, si basa sull’attivazione del diaframma, facendo sì che l’aria riempia principalmente l’addome anziché il torace. Questo tipo di respirazione aiuta a diminuire sintomi come tachicardia, tensione muscolare e senso di affanno, ed è particolarmente utile nei momenti di ansia acuta o di agitazione. La sua messa in pratica prevede la distinzione di tre momenti, ossia inspirazione, trattenimento ed espirazione dell’aria. Le sequenze di azioni da compiere sono le seguenti: 
+
+(1) Assumi una posizione comoda, con i piedi ben appoggiati a terra e le gambe leggermente divaricate; 
+(2) Appoggia il palmo della mano sinistra sul torace e quello della mano destra sull’addome per percepire meglio i tuoi respiri; 
+(3) Inspira lentamente dal naso, riempiendo bene i polmoni per tre secondi: sentirai la pancia gonfiarsi; (4) trattieni il respiro per un secondo 
+(5) Espira dalla bocca, rilasciando l&apos;aria in tre secondi, percepirai la tua pancia che si sgonfia; 
+(6) Una volta espulsa tutta l&apos;aria ricomincia l&apos;esercizio dall&apos;inspirazione.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Respiro_affannoso -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Respiro_affannoso">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_variant_of_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attivazione_Fisiologica"/>
+        <rdfs:comment>Sensazione di non riuscire a respirare a fondo o di dover respirare rapidamente. L’utente può parlare di “aria che non entra”, “fiato corto” o bisogno di sospirare continuamente. Questo sintomo è spesso accompagnato da paura di perdere il controllo o svenire.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Rilassamento_muscolare_progressivo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Rilassamento_muscolare_progressivo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <rdfs:comment>Approccio volta a ridurre tensione e stress muscolare attraverso la contrazione e il successivo rilascio controllato dei principali gruppi muscolari del corpo. L’obiettivo è aumentare la consapevolezza della differenza tra tensione e rilassamento, favorendo uno stato di calma fisica e mentale. Tale approccio può essere praticato in qualsiasi luogo tranquillo e richiede concentrazione sui segnali corporei. Un esempio pratico è il seguente: 
+
+(1) Siediti o sdrai ati in una posizione comoda, con la schiena dritta e i piedi appoggiati a terra.
+(2) Chiudi gli occhi e fai alcuni respiri profondi e lenti, inspirando dal naso ed espirando dalla bocca.
+(3) Inizia dai piedi: contrai i muscoli dei piedi per circa 5 secondi, poi rilascia lentamente e percepisci la sensazione di rilassamento.
+(4) Procedi verso i polpacci, le cosce, i glutei, l’addome, le mani, le braccia, le spalle, il collo e infine il volto, contrarre e rilasciare ciascun gruppo muscolare per 5–10 secondi.
+(5) Mantieni l’attenzione sulle sensazioni di rilassamento che emergono dopo ogni rilascio.
+(6) Termina con alcuni respiri profondi, focalizzandoti sullo stato di calma generale.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Rimuginio -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Rimuginio">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Cognitivi"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Costruzione_worry_tree"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Mindfulness_based_cognitive_therapy"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Pausa_dalle_preoccupazioni"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Problem_solving"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <rdfs:comment>Processo mentale caratterizzato da pensieri ripetitivi e circolari, spesso focalizzati su problemi, errori o preoccupazioni. L’utente può descriverlo come “pensare sempre alle stesse cose” o “non riuscire a spegnere la mente”.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Alimentazione_equilibrata -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Alimentazione_equilibrata">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Alimentazione_equilibrata"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Attività_fisica_regolare -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Attività_fisica_regolare">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attività_fisica_regolare"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Behavior_Activation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Behavior_Activation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Behavior_Activation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Circolazione_del_rimuginio -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Circolazione_del_rimuginio">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Circolazione_del_rimuginio"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Costruzione_worry_tree -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Costruzione_worry_tree">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Costruzione_worry_tree"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Esosizione_graduale_alle_situazioni_temute -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Esosizione_graduale_alle_situazioni_temute">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Esosizione_graduale_alle_situazioni_temute"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Guided_self_strutturato -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Guided_self_strutturato">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Guided_self_strutturato"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Journaling_positivo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Journaling_positivo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Journaling_positivo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Mindfulness_based_cognitive_therapy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Mindfulness_based_cognitive_therapy">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Mindfulness_based_cognitive_therapy"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Pacing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Pacing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Pacing"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Pausa_dalle_preoccupazioni -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Pausa_dalle_preoccupazioni">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Pausa_dalle_preoccupazioni"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Problem_solving -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Problem_solving">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Problem_solving"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Psicoeducazione -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Psicoeducazione">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Psicoeducazione"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Regolazione_ritmi_sonno_veglia -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Regolazione_ritmi_sonno_veglia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Regolazione_ritmi_sonno_veglia"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Respirazione_diaframmatica -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Respirazione_diaframmatica">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Respirazione_diaframmatica"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Rilassamento_muscolare_progressivo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Rilassamento_muscolare_progressivo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Rilassamento_muscolare_progressivo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Supporto_sociorelazionale -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Supporto_sociorelazionale">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Supporto_sociorelazionale"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Terapia_cognitivo_comportamentale -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Terapia_cognitivo_comportamentale">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Terapia_interpersonale -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Terapia_interpersonale">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_interpersonale"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Yoga -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Semp_Yoga">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_semplificati"/>
+        <untitled-ontology-42:is_variant_of_standard_technique rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Yoga"/>
+        <rdfs:comment>Yoga semplificato
+Obiettivo: guidare l’utente a fare movimenti semplici e respirazione per calmare il corpo e la mente, usando istruzioni brevi, concrete e sequenziali, adattate a chi ha difficoltà cognitive o bassa attenzione.
+
+Regole per il sistema:
+1. Parlare direttamente all’utente, usando frasi brevi, verbi concreti e domande semplici. Esempio: “Alza le braccia sopra la testa. Inspira dal naso… Ora abbassale lentamente. Espira dalla bocca.”
+2. Fornire un passo alla volta, senza introdurre più di un’azione alla volta.
+3. Non dare spiegazioni teoriche sul respiro o sul corpo.
+4. Non usare termini tecnici come “asana”, “stretching” o “posizione yoga”.
+5. Usare domande o inviti concreti per ogni movimento o respirazione. Esempio: “Piega le ginocchia, senti le gambe forti?” o “Allunga il braccio destro verso l’alto… ora il sinistro?”
+6. Integrare sempre la respirazione lenta, spiegata in modo concreto: “Inspira dal naso, gonfia la pancia… espira dalla bocca, sgonfia la pancia.”
+7. Offrire supporti visivi o uditivi quando possibile: video brevi, immagini con frecce o simboli, audio guidati che scandiscono i movimenti e il respiro.
+8. Dare sempre una frase di rassicurazione, soprattutto per utenti con ansia o bassa attenzione:
+- “Puoi fare solo alcuni movimenti se vuoi.
+- “Non serve fare tutto perfetto.”
+- “Respira lentamente mentre ti muovi.”
+9. Terminare con un momento di osservazione del corpo. Esempio: “Resta un momento fermo… senti il corpo calmo e leggero.”
+9. Adattare il numero di movimenti alla capacità dell’utente - versione completa: 5–6 movimenti + respirazione; versione ultra-minimal: 2–3 movimenti principali + respirazione
+
+Supporti utili:
+- Video semplici yoga; 
+-Video semplici respirazione;
+- Audio guidato che dice “alza le braccia… piega… respira”; 
+- Immagini di ogni postura semplice; 
+- Schede illustrate con frecce e simboli;</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sensi_di_colpa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sensi_di_colpa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Psicoemotivi"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Journaling_positivo"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Psicoeducazione"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_interpersonale"/>
+        <rdfs:comment>Tendenza a valutarsi in modo eccessivamente negativo, attribuendosi colpe sproporzionate o percependosi come inutili o di peso per gli altri. Spesso accompagnata da rimuginio su errori passati e autosvalutazione costante.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Spasmi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Spasmi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_variant_of_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attivazione_Fisiologica"/>
+        <rdfs:comment>Contrazioni muscolari improvvise e brevi che possono essere avvertite come scatti o sobbalzi del corpo. Spesso compaiono in momenti di forte tensione emotiva o anticipazione ansiosa e possono essere interpretati dall’utente come segnali di perdita di controllo.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sudorazione -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sudorazione">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_variant_of_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attivazione_Fisiologica"/>
+        <rdfs:comment>Produzione eccessiva di sudore non legata a caldo o attività fisica, spesso localizzata a mani, ascelle o viso. L’utente può descriverla come “mani sempre sudate” o “sensazione di caldo improvviso”, spesso accompagnata da imbarazzo o disagio sociale.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Suicidio -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Suicidio">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Comportamentali"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Problem_solving"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Supporto_sociorelazionale"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <rdfs:comment>Presenza di pensieri ricorrenti legati alla morte o al desiderio di non esistere più, che possono variare da idee passive a intenti più strutturati: si passa dal solo pensiero che non svegliarsi più sia meglio sia per il soggetto in questione che per le persone che lo circondano, fino alla pianificazione dettagliata. Spesso emergono come espressione di sofferenza intensa e senso di impotenza.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Supporto_sociorelazionale -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Supporto_sociorelazionale">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <rdfs:comment>Approccio che promuove il mantenimento delle relazioni significative con le persone che ci circondano (es. familiari, amici, gruppi di supporto etc.), le quali fungono da risorsa o punto di ancoraggio a cui aggrapparsi per affrontare il disagio emotivo. Include la possibilità di condividere esperienze, esprimere la propria interiorità emotiva, ricevere ascolto, comprensione e incoraggiamento. Questo approccio aiuta a ridurre il senso di isolamento, normalizzare il vissuto di sofferenza e rafforzare il senso di appartenenza, favorendo una maggiore resilienza emotiva e una migliore gestione dei sintomi.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Tensione_muscolare -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Tensione_muscolare">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attività_fisica_regolare"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Mindfulness_based_cognitive_therapy"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <rdfs:comment>Stato di contrazione muscolare prolungata e involontaria, spesso localizzata a collo, spalle, mandibola o schiena. L’utente può descriverla come rigidità, dolore sordo, sensazione di “corpo sempre contratto” o difficoltà a rilassarsi fisicamente. Questo sintomo riflette un’attivazione costante del sistema di allerta e può contribuire a dolore cronico o cefalea.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <rdfs:comment>Approccio psicoterapeutico strutturato e orientato al presente che si basa sull’interazioni tra pensieri, emozioni e comportamenti. In particolare, parte dal presupposto che il disagio psicologico sia dovuto all’apprensione di schemi comportamentali e di pensiero disfunzionali, i quali, tuttavia, possono essere modificati. La modificazione prevede innanzitutto il riconoscimento dei propri pensieri automatici, delle convinzioni profonde e dei modelli comportamentali che contribuiscono al disagio in questione, al fine di imparare successivamente, tramite un’operazione di ristrutturazione cognitiva, a mettere in discussione penseri negativi, rigidi o irrealistici. Quest’ultimi vengono in tal modo sostituiti con interpretazioni funzionali e aderenti alla realtà. Parallelamente, sono impiegate anche strategie comportamentali (es. pianificazione di attività, esposizione graduale, allenamento alle abilità) per favorire cambiamenti concreti nel modo di agire e affrontare le difficoltà. Si tratta di un approccio che dunque permette lo sviluppo di competenze pratiche trasferibili nella vita quotidiana che, a loro volta, favoriscono lo sviluppo di un senso di controllo.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_interpersonale -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_interpersonale">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <rdfs:comment>Approccio psicoterapeutico strutturato che si concentra sulle relazioni interpersonali e su come queste influenzino l’umore, al fine di identificare i problemi o i conflitti nelle relazioni personali e sviluppare strategie per affrontarli in modo costruttivo, migliorando così il benessere emotivo. IPT non interviene direttamente sui pensieri negativi, ma lavora sul contesto sociale e relazionale che può contribuire alla depressione. Nello specifico, i passaggi pratici possono prevedere: mappatura delle relazioni significative con individuazione di quelle che fungono da fonte di stress, individuazione dei momenti di transizione che influenzano l’umore (es. perdita del lavoro, lutto, cambiamenti nelle relazioni, etc.), discussione dei sentimenti correlati a tali momenti, pianificazione di strategie concrete di risoluzione, messa in pratica della nuova modalità di interazione con eventuali aggiustamenti sulla base dei feedback che si ricavano dalla dimensione esperienziale.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Tremori -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Tremori">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_variant_of_symptom rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Attivazione_Fisiologica"/>
+        <rdfs:comment>Movimenti involontari e ritmici di mani, gambe o altre parti del corpo, spesso associati a nervosismo o tensione intensa. L’utente può descriverli come “mani che tremano”, “corpo che vibra” o difficoltà a mantenere fermezza nei movimenti, specialmente in situazioni percepite come minacciose.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Umore_depresso -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Umore_depresso">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Psicoemotivi"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Behavior_Activation"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Supporto_sociorelazionale"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_interpersonale"/>
+        <untitled-ontology-42:tends_to_co-occour_with rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbi_del_sonno"/>
+        <untitled-ontology-42:tends_to_co-occour_with rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Facile_affaticabilità"/>
+        <untitled-ontology-42:tends_to_co-occour_with rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sensi_di_colpa"/>
+        <rdfs:comment>Stato emotivo persistente di tristezza, vuoto o pesantezza emotiva che permea gran parte della giornata. L’utente può descriverlo come “sentirsi spento”, “vivere tutto in grigio” o non riuscire più a provare leggerezza emotiva.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Uso_maggiore_di_alcol_e_droghe -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Uso_maggiore_di_alcol_e_droghe">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Comportamentali"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Disturbo_depressivo_maggiore"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Guided_self_strutturato"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Psicoeducazione"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Supporto_sociorelazionale"/>
+        <rdfs:comment>Presenza di pensieri ricorrenti legati alla morte o al desiderio di non esistere più, che possono variare da idee passive a intenti più strutturati. Spesso emergono come espressione di sofferenza intensa e senso di impotenza.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Vertigini -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Vertigini">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Sintomi_Fisici"/>
+        <untitled-ontology-42:is_associated_with_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Respirazione_diaframmatica"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Rilassamento_muscolare_progressivo"/>
+        <untitled-ontology-42:is_managed_by rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Terapia_cognitivo_comportamentale"/>
+        <rdfs:comment>Sensazione di instabilità, giramento di testa o percezione che l’ambiente oscilli. L’utente può descriverla come “testa leggera”, “camminare come su una barca” o paura improvvisa di cadere, spesso senza una causa fisica evidente.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Yoga -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Yoga">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#ApprocciDiSupporto"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Approcci_di_supporto_standard"/>
+        <untitled-ontology-42:is_used_for_emotion rdf:resource="http://www.semanticweb.org/saiid/ontologies/2026/0/untitled-ontology-42#Ansia_generalizzata"/>
+        <rdfs:comment>Pratica mente-corpo che combina posture fisiche, esercizi di respirazione controllata e tecniche di concentrazione o meditazione, al fine di aumentare flessibilità, forza e equilibrio corporeo, con conseguente riduzione dello stresso e aumento del senso di calma mentale. Lo yoga aiuta a diventare più consapevoli delle tensioni fisiche e dei pensieri, promuovendo uno stato di rilassamento e benessere complessivo. Un esempio pratico basilare di esecuzione è il seguente: 
+
+(1) Trova uno spazio tranquillo e distendi un tappetino; 
+(2) Inizia con alcune respirazioni profonde e lente, concentrandoti sul respiro; 
+(3) Esegui posture di base come il gatto-mucca (per la colonna vertebrale), la posizione del bambino (per rilassare schiena e spalle) e a posizione della montagna (per stabilità e allineamento); 
+(4) Mantieni ogni posizione per 20–30 secondi, percependo le sensazioni corporee;
+(5) Concludi con la posizione sdraiata, rilassando completamente il corpo e concentrandoti nuovamente sul respiro per alcuni minuti.</rdfs:comment>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
